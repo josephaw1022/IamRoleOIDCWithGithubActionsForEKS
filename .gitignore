@@ -1,0 +1,20 @@
+# Ignore real environment file
+.env
+
+# Keep the sample env
+!sample.env
+
+# Ignore generated JSON policy files
+trust-policy-github-oidc.json
+policy-eks-basic-access.json
+
+# Ignore common temporary/system files
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+
+
+policy-eks-basic-access.json
+trust-policy-github-oidc.json
