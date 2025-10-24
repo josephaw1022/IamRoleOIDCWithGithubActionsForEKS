@@ -41,7 +41,7 @@ Before using this repository, make sure you:
 
 1. Have the **AWS CLI** installed and configured (`aws configure`).
 2. Have permissions to manage IAM and EKS (AdministratorAccess or equivalent).
-3. Clone this repository locally (you know how).
+3. Clone this repository locally.
 
 ---
 
